@@ -45,7 +45,7 @@ export default function ContattiClient() {
   ];
 
   const { googleMapsUrl, appleMapsUrl, embedUrl } = useMemo(() => {
-    const q = encodeURIComponent("Corso Padova 65, 36100 Vicenza, Italia");
+    const q = encodeURIComponent("Via G. Ferrari 14, 36100 Vicenza, Italia");
     return {
       googleMapsUrl: `https://www.google.com/maps/search/?api=1&query=${q}`,
       appleMapsUrl: `https://maps.apple.com/?q=${q}`,
